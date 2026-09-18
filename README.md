@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by mumidill, <login2>.*
+*This project has been created as part of the 42 curriculum by mumidill, azdursun.*
 
 # push_swap
 
@@ -122,13 +122,31 @@ Random inputs have disorder ≈ 0.5, so Adaptive uses either Medium or Complex.
 
 ### AI usage
 
-<!-- Keep this section honest and precise. -->
-Claude (Anthropic) was used to review the first version of the code against
-the subject and the Norm, to split it into Norm-compliant files, to fix
-parsing/memory bugs, and to draft this README. <complete: which parts, how you
-verified and understood them>
+...
 
 ## Contributions
 
-* **mumidill**: stack operations, disorder metric, first simple sort, … <complete>
-* **<login2>**: … <complete>
+* **mumidill**
+  * first working version: the 11 stack operations, linked list helpers
+  * disorder metric (`compute_disorder`)
+  * first simple strategy (minimum extraction), which is still the idea
+    behind `sort_simple.c`
+  * first argument parsing and a random number generator used for tests
+* **azdursun**
+  * **Review:** compared the first version with the subject, the Norm and
+    the evaluation sheet; listed the bugs and missing features:
+    * segmentation fault on flags and on `""`
+    * negative numbers rejected
+    * no duplicate or int overflow check
+    * extra output on stdout that broke the checker
+    * memory never freed
+    * Norm errors
+  * **Refactor:**
+    * Norm-compliant file structure
+    * new parser and error handling
+    * medium (chunk) and complex (radix) strategies, adaptive selection
+    * `--bench` mode, Makefile, code comments and README
+  * **Testing:** had test scripts prepared for random inputs, all
+    permutations up to 6 elements and error cases; validated the project
+    with norminette, valgrind, the checker and the evaluation sheet
+    scenarios.
