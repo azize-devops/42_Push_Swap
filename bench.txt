@@ -1,5 +1,0 @@
-[bench] disorder:  100.00%
-[bench] strategy:  Simple / O(n²)
-[bench] total_ops:  8
-[bench] sa:  1  sb:  0  ss:  0  pa:  2  pb:  2
-[bench] ra:  1  rb:  0  rr:  0  rra:  2  rrb:  0  rrr:  0

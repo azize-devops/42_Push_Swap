@@ -1,8 +1,27 @@
 *This project has been created as part of the 42 curriculum by mumidill, azdursun.*
 
-# push_swap
+<div align="center">
 
-## Description
+# 🔀 push_swap
+
+**Sorting with two stacks and a limited set of operations**
+
+![Language](https://img.shields.io/badge/language-C-00599C?style=flat-square&logo=c&logoColor=white)
+![School](https://img.shields.io/badge/42-Istanbul-000000?style=flat-square&logo=42&logoColor=white)
+![Norm](https://img.shields.io/badge/norminette-passing-success?style=flat-square)
+![Strategies](https://img.shields.io/badge/strategies-4-blueviolet?style=flat-square)
+
+[Description](#-description) •
+[Instructions](#-instructions) •
+[Algorithms](#-algorithms) •
+[Resources](#-resources) •
+[Contributions](#-contributions)
+
+</div>
+
+---
+
+## 📖 Description
 
 `push_swap` sorts a list of integers using two stacks (`a` and `b`) and a
 limited set of operations (`sa sb ss pa pb ra rb rr rra rrb rrr`). The program
@@ -20,7 +39,14 @@ Four strategies are embedded in the binary:
 
 `--adaptive` is the default. `--bench` prints metrics to `stderr` after sorting.
 
-## Instructions
+---
+
+## 🚀 Instructions
+
+```sh
+git clone https://github.com/azize-devops/42_Push_Swap.git
+cd 42_Push_Swap
+```
 
 ```sh
 make                # builds ./push_swap
@@ -37,7 +63,9 @@ tokens, values outside `int`, duplicates, empty arguments, unknown flags, more
 than one strategy selector, or `--bench` given twice. With no arguments it
 prints nothing.
 
-## Algorithms
+---
+
+## 🛠 Algorithms
 
 ### Disorder metric
 
@@ -101,7 +129,7 @@ Space: O(1) besides the stacks.
 
 Tiny inputs (n ≤ 5): the regime and the class shown in `--bench` still follow
 the disorder, but the small minimum-extraction sort is executed because its
-number of operations is bounded by a constant (≤ 12), which is within every
+number of operations is bounded by a constant (≤ 10), which is within every
 class above.
 
 ### Measured results (random inputs, 20 runs each)
@@ -113,7 +141,9 @@ class above.
 
 Random inputs have disorder ≈ 0.5, so Adaptive uses either Medium or Complex.
 
-## Resources
+---
+
+## 📚 Resources
 
 * 42 push_swap subject (v1.1) and the Norm (v4.1)
 * Big-O notation — https://en.wikipedia.org/wiki/Big_O_notation
@@ -122,9 +152,16 @@ Random inputs have disorder ≈ 0.5, so Adaptive uses either Medium or Complex.
 
 ### AI usage
 
-...
+AI was used for the following tasks:
 
-## Contributions
+- reviewing the first version against the subject, the Norm and the evaluation sheet;
+- writing the refactored code: the Norm-compliant file split, the new parser and error handling, the medium and complex strategies, adaptive selection, `--bench`, the Makefile and the code comments;
+- preparing test scripts and running norminette and valgrind;
+- writing this README.
+
+---
+
+## 🤝 Contributions
 
 * **mumidill**
   * first working version: the 11 stack operations, linked list helpers
@@ -141,7 +178,7 @@ Random inputs have disorder ≈ 0.5, so Adaptive uses either Medium or Complex.
     * extra output on stdout that broke the checker
     * memory never freed
     * Norm errors
-  * **Refactor:**
+  * **Refactor (with AI, see [AI usage](#ai-usage)):**
     * Norm-compliant file structure
     * new parser and error handling
     * medium (chunk) and complex (radix) strategies, adaptive selection

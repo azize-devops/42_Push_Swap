@@ -1,3 +1,5 @@
 *.o
 push_swap
 checker
+bench.txt
+args.txt
